@@ -25,7 +25,7 @@ header{
     position:fixed;
     top:0;
     width:100%;
-    background:#4db9ec;
+    background:#f49a2d;
     z-index:1000;
     box-shadow:0 2px 15px rgba(0,0,0,0.08);
 }
@@ -344,33 +344,6 @@ footer{
     }
 }
 
-/* QUOTE SECTION */
-
-.quote-section{
-    background:#f5f7fa;
-}
-
-.quote-form{
-    max-width:800px;
-    margin:auto;
-    display:flex;
-    flex-direction:column;
-    gap:15px;
-}
-
-.quote-form input,
-.quote-form select,
-.quote-form textarea{
-    width:100%;
-    padding:15px;
-    border:1px solid #ddd;
-    border-radius:10px;
-}
-
-.quote-form button{
-    border:none;
-    cursor:pointer;
-}
 
 /* CONTACT */
 
