@@ -1,131 +1,4 @@
-```html
-<!DOCTYPE html>
-<html lang="en">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Dzonn Projects | Integrated Maintenance Solutions</title>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <link rel="stylesheet" href="css/style.css">
-</head>
-
-<body>
-
-<header>
-    <nav class="navbar">
-
-        <div class="logo">
-            <img src="images/logo.jpg" alt="Dzonn Projects Logo">
-
-            <div class="logo-text">
-                <h2>DZONN PROJECTS</h2>
-                <span>(PTY) LTD</span>
-            </div>
-        </div>
-
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-
-    </nav>
-</header>
-
-<section class="hero" id="home">
-
-    <div class="hero-text">
-        <h1>Integrated Maintenance Solutions</h1>
-
-        <p>
-            Professional Building, Electrical and Mechanical
-            Maintenance Services.
-        </p>
-
-        <a href="#contact" class="btn">
-            Contact Us
-        </a>
-    </div>
-
-    <div class="hero-image">
-        <img src="images/hero.jpg" alt="Maintenance Team">
-    </div>
-
-</section>
-
-<section class="about" id="about">
-
-    <div class="container">
-
-        <div class="about-text">
-            <h2>About Dzonn Projects</h2>
-
-            <p>
-                Dzonn Projects offers integrated maintenance solutions including
-                building maintenance, electrical maintenance, mechanical maintenance,
-                maintenance reporting and emergency call-out services.
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
-<section class="services" id="services">
-
-    <h2 class="section-title">Our Services</h2>
-
-    <div class="services-grid">
-
-        <div class="service-card">
-            <i class="fas fa-building"></i>
-            <h3>Building Maintenance</h3>
-        </div>
-
-        <div class="service-card">
-            <i class="fas fa-bolt"></i>
-            <h3>Electrical Maintenance</h3>
-        </div>
-
-        <div class="service-card">
-            <i class="fas fa-cogs"></i>
-            <h3>Mechanical Maintenance</h3>
-        </div>
-
-        <div class="service-card">
-            <i class="fas fa-phone"></i>
-            <h3>24/7 Call-Out Service</h3>
-        </div>
-
-    </div>
-
-</section>
-
-<section class="contact" id="contact">
-
-    <h2 class="section-title">Contact Us</h2>
-
-    <p>📞 +27 81 509 3742</p>
-    <p>✉ admin@dzonnprojects.co.za</p>
-
-</section>
-
-<footer>
-    <p>© 2026 Dzonn Projects (Pty) Ltd</p>
-</footer>
-
-<script src="js/script.js"></script>
-
-</body>
-</html>
-``````html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -150,9 +23,8 @@
             <img src="images/logo.jpg" alt="Dzonn Projects Logo">
 
             <div class="logo-text">
-                <h2>DZONN PROJECTS</h2>
-                <span>(PTY) LTD</span>
-            </div>
+                
+                
         </div>
 
         <ul class="nav-links">
@@ -163,10 +35,10 @@
             <li><a href="#contact">Contact</a></li>
         </ul>
 
-        <a href="#contact" class="quote-btn">
+        <a href="#quote" class="btn-primary">
             Request a Quote
         </a>
-
+        
     </nav>
 </header>
 
@@ -185,7 +57,7 @@
         </p>
 
         <div class="hero-buttons">
-            <a href="#contact" class="btn-primary">Request a Quote</a>
+            <a href="#quote" class="btn-primary">Request a Quote</a>
             <a href="#services" class="btn-secondary">Our Services</a>
         </div>
 
@@ -332,6 +204,68 @@
 
 </section>
 
+<!-- REQUEST A QUOTE -->
+
+<section class="quote-section" id="quote">
+
+    <div class="container">
+
+        <h2 class="section-title">Request A Quote</h2>
+
+        <form class="quote-form">
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="text" placeholder="Company Name">
+
+            <input type="email" placeholder="Email Address" required>
+
+            <input type="tel" placeholder="Phone Number">
+
+            <input type="text" placeholder="Project Location">
+
+           <!-- REQUEST A QUOTE -->
+
+<section class="quote-section" id="quote">
+
+    <div class="container">
+
+        <h2 class="section-title">Request A Quote</h2>
+
+        <form class="quote-form">
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="text" placeholder="Company Name">
+
+            <input type="email" placeholder="Email Address" required>
+
+            <input type="tel" placeholder="Phone Number">
+
+            <input type="text" placeholder="Project Location">
+
+            <select required>
+                <option value="">Select Service Required</option>
+                <option>General Building Maintenance</option>
+                <option>Electrical Maintenance</option>
+                <option>Mechanical Maintenance</option>
+                <option>Maintenance Reporting</option>
+                <option>Customer Help Desk</option>
+                <option>24/7 Call-Out Service</option>
+            </select>
+
+            <textarea rows="6" placeholder="Describe the work required"></textarea>
+
+            <button type="submit" class="btn-primary">
+                Request Quote
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
 <!-- CONTACT -->
 
 <section class="contact" id="contact">
@@ -340,17 +274,72 @@
 
         <h2 class="section-title">Contact Us</h2>
 
-        <p><i class="fas fa-phone"></i> +27 81 509 3742</p>
-        <p><i class="fas fa-envelope"></i> admin@dzonnprojects.co.za</p>
+        <div class="contact-grid">
+
+            <div class="contact-info">
+
+                <h3>Dzonn Projects (Pty) Ltd</h3>
+
+                <p>
+                    <i class="fas fa-map-marker-alt"></i>
+                    MR 566 Main Road, Enkanyezini Area,
+                    Camperdown, KwaZulu-Natal, 3720
+                </p>
+
+                <p>
+                    <i class="fas fa-phone"></i>
+                    +27 81 059 3742
+                </p>
+
+                <p>
+                    <i class="fas fa-envelope"></i>
+                    info@dzonnprojects.co.za
+                </p>
+
+                <p>
+                    <i class="fas fa-clock"></i>
+                    Monday - Friday | 08:00 - 17:00
+                </p>
+
+                <iframe
+                    src="https://maps.google.com/maps?q=Camperdown%20KwaZulu-Natal&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                    width="100%"
+                    height="300"
+                    style="border:0;border-radius:12px;"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+            <div class="contact-form">
+
+                <h3>Send Us A Message</h3>
+
+                <form>
+
+                    <input type="text" placeholder="Full Name" required>
+
+                    <input type="email" placeholder="Email Address" required>
+
+                    <input type="tel" placeholder="Phone Number">
+
+                    <input type="text" placeholder="Company Name">
+
+                    <textarea rows="6" placeholder="Your Message"></textarea>
+
+                    <button type="submit" class="btn-primary">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
 
     </div>
 
 </section>
-
-<a href="https://wa.me/27815093742" class="whatsapp-btn" target="_blank">
-    <i class="fab fa-whatsapp"></i>
-</a>
-
 <footer>
     <p>© 2026 Dzonn Projects (Pty) Ltd. All Rights Reserved.</p>
 </footer>
@@ -359,5 +348,5 @@
 
 </body>
 </html>
-```
+
 

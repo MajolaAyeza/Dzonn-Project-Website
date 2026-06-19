@@ -37,33 +37,14 @@ header{
     padding:15px 5%;
 }
 
-/* LOGO */
-
 .logo{
     display:flex;
     align-items:center;
-    gap:12px;
 }
 
 .logo img{
-    height:70px;
+    height:80px;
     width:auto;
-}
-
-.logo-text{
-    display:flex;
-    flex-direction:column;
-}
-
-.logo-text h2{
-    color:#0b3d91;
-    font-size:1.2rem;
-    font-weight:700;
-}
-
-.logo-text span{
-    color:#666;
-    font-size:0.8rem;
 }
 
 /* NAVIGATION */
@@ -363,3 +344,122 @@ footer{
     }
 }
 
+/* QUOTE SECTION */
+
+.quote-section{
+    background:#f5f7fa;
+}
+
+.quote-form{
+    max-width:800px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.quote-form input,
+.quote-form select,
+.quote-form textarea{
+    width:100%;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.quote-form button{
+    border:none;
+    cursor:pointer;
+}
+
+/* CONTACT */
+
+.contact{
+    background:#ffffff;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    margin-top:40px;
+}
+
+.contact-info,
+.contact-form{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.contact-info h3,
+.contact-form h3{
+    color:#0b3d91;
+    margin-bottom:20px;
+}
+
+.contact-info p{
+    margin-bottom:15px;
+}
+
+.contact-info i{
+    color:#f7941d;
+    margin-right:10px;
+}
+
+.contact-form form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.contact-form button{
+    border:none;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+/* QUOTE SECTION */
+
+.quote-section{
+    background:#f5f7fa;
+}
+
+.quote-form{
+    max-width:800px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.quote-form input,
+.quote-form select,
+.quote-form textarea{
+    width:100%;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:1rem;
+}
+
+.quote-form button{
+    border:none;
+    cursor:pointer;
+}
