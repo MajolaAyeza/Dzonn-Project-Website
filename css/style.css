@@ -25,7 +25,7 @@ header{
     position:fixed;
     top:0;
     width:100%;
-    background:#f49a2d;
+    background:#fa9b27;
     z-index:1000;
     box-shadow:0 2px 15px rgba(0,0,0,0.08);
 }
@@ -63,11 +63,11 @@ header{
 }
 
 .nav-links a:hover{
-    color:#0b3d91;
+    color:#f28c10;
 }
 
 .quote-btn{
-    background:#0b3d91;
+    background:#f66a1f;
     color:#fff;
     text-decoration:none;
     padding:12px 25px;
@@ -76,7 +76,7 @@ header{
 }
 
 .quote-btn:hover{
-    background:#082d6a;
+    background:#fc662b;
 }
 
 /* HERO */
@@ -98,7 +98,7 @@ header{
 .hero-text h1{
     font-size:4.5rem;
     margin-bottom:20px;
-    color:#0b3d91;
+    color:#1d0b91;
     line-height:1.2;
 }
 
@@ -127,8 +127,10 @@ header{
 
 .btn-primary,
 .btn-secondary{
-    padding:15px 30px;
+    background:#f7941d;
+    color:white;
     border-radius:40px;
+    padding:15px 30px;
     text-decoration:none;
     font-weight:600;
     transition:.3s;
@@ -140,7 +142,7 @@ header{
 }
 
 .btn-secondary{
-    background:#0b3d91;
+    background:#f96f34;
     color:white;
 }
 
@@ -174,7 +176,7 @@ header{
 
 .feature i{
     font-size:2.5rem;
-    color:#0b3d91;
+    color:#f78137;
     margin-bottom:15px;
 }
 
